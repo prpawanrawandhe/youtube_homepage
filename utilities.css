@@ -1,0 +1,271 @@
+body {
+    padding: 0;
+    margin: 0;
+    background-color: black;
+    font-family: 'Inter', sans-serif;
+    overflow-x:hidden;
+}
+
+.header {
+    height: 18vh;
+    background-color: #0f0f0f;
+    position: relative;
+}
+
+.SearchBar {
+    border-radius: 20px;
+    background-color: rgb(23, 23, 23);
+    width: 45vw;
+    display: flex;
+    justify-content: space-between;
+    top: 6px;
+    margin: auto;
+    position: relative;
+    border: 1px solid hsl(0, 0%, 18.82%);
+}
+
+.SearchBar input {
+    border-radius: 20px;
+    background: none;
+    padding: 0 12px;
+    border: none;
+    color: white;
+    font-size: 12px; 
+}
+
+input:focus {
+  border: 2px solid rgba(76, 0, 255, 0.385);
+
+}
+
+
+.SearchBar button {
+    width: 45px;
+    background-color: hsl(0, 0%, 18.82%);
+    border-radius: 0 20px 20px 0;
+    border-style: none;
+    padding: 3px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.icons {
+    background: transparent;
+    filter: invert(1);
+    transform: scale(0.8);
+}
+
+.circle {
+    height: 28px;
+    width: 28px;
+    position: relative;
+    bottom: 24px;
+    left: 755px;
+    border-radius: 20px;
+    background-color:hsl(0, 0%, 18.82%);
+}
+
+.create{
+    height: 20px;
+    width: 62px;
+    padding: 3px;
+    position: relative;
+    bottom: 78px;
+    left: 850px;
+    color: white;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    background-color: hsl(0, 0%, 18.82%);
+}
+
+.create img{
+    transform: scale(0.7);
+}
+
+.micro {
+    position: absolute;
+    fill: white;
+    transform: scale(0.7);
+}
+.bell{
+    height: 28px;
+    width: 28px;
+    position: relative;
+    bottom: 102px;
+    left: 930px;
+    border-radius: 20px;
+    transform: scale(0.9);
+}
+
+.login{
+    height: 25px;
+    width: 25px;
+    padding: 3px;
+    position: relative;
+    bottom: 133px;
+    left: 970px;
+    color: white;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    border-radius: 20px;
+    background-color: hsl(0, 0%, 18.82%);
+}
+
+
+.logo {
+    position: absolute;
+    top: 12px;
+    left: 45px;
+    transform: scale(0.75);
+    fill: white;
+    z-index: 1;
+}
+
+.sidebar{
+    background-color : #0f0f0f;
+    height: 89vh;
+    color: white;
+    width: 17vw;
+    position: absolute;
+    top: 50px;
+    overflow-y: scroll;
+    overflow-X: hidden;
+    z-index: 1;
+}
+
+.sidelogo{
+    position: relative;
+    left:18px;
+    bottom: 48px;
+    z-index: 2;
+}
+
+.sidebar {
+  scrollbar-width: thin; 
+  scrollbar-color: #2b2b2f #0f0f10;
+}
+
+.upperSide{
+    position: relative;
+    top: 0px;
+    height: 85px;
+    width: 170px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.23);
+}
+
+.sidebar img{
+    filter: invert();
+    transform: scale(0.7);
+}
+
+.sidebar li{
+    position: relative;
+    margin: 0px 5px ;
+    right: 30px;
+    bottom: 12px;
+    list-style: none;
+    font-size: 10px;
+    gap: 18px;
+    padding: 2px;
+    display: flex;
+    align-items:center
+    
+
+}
+.upperSide1{
+    position: relative;
+    top: 25px;
+    height: 180px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.23);
+}
+
+
+.forwardElement{
+    display: flex;
+    align-content: center;
+    position: relative;
+    right: 20px;
+    bottom: 25px;
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.forwardElement1{
+    display: flex;
+    align-content: center;
+    position: relative;
+    right: 20px;
+    top: 0px;
+    font-size: 12px;
+    font-weight: 550;
+}
+
+.upperSide1 li{
+    position: relative;
+    bottom: 15px;
+    margin: 0px 5px ;
+}
+
+.lowerside{
+    position: relative;
+    top: 25px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.23);
+}
+
+.lowerside li{
+    position: relative;
+    top: 10px;
+}
+
+.lowerside1{
+    position: relative;
+    top: 25px;
+    height: 110px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.23);
+}
+
+.sidefooter{
+    position: relative;
+    top: 25px;
+}
+.sidefooter p{
+    font-size: 10px;
+    color: #aaa;
+    margin: 15px;
+}
+
+.sidefooter .pr{
+    font-size: 10px;
+    color: #717171;
+    margin: 15px;
+}
+
+.suggetions{
+    height: 30px;
+    width: 800px;
+    /* background-color: red; */
+    position: relative;
+    z-index: 3;
+    bottom:125px;
+    left: 200px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.box{
+    border-radius: 5px;
+    background-color: hsla(0, 3%, 41%, 0.363);
+    font-size: 10px;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    padding: 7px;
+    color: white;
+}
